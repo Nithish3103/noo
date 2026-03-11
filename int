@@ -1,0 +1,65 @@
+ mkdir lab1
+
+
+$ cd lab1
+
+$ git init
+
+$ echo "hello">file.txt
+
+$ git add .
+
+
+$ git commit -m"first commit"
+[master (root-commit) c3ba889] first commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 file.txt
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/m/teju2/lab1 (master)
+$ git remote add origin https://github.com/vvce23ise0048-sys/lab1.git
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/m/teju2/lab1 (master)
+$ git remote add https://github.com/vvce23ise0048-sys/lab1.git
+usage: git remote add [<options>] <name> <url>
+
+    -f, --[no-]fetch      fetch the remote branches
+    --[no-]tags           import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --[no-]track <branch>
+                          branch(es) to track
+    -m, --[no-]master <branch>
+                          master branch
+    --[no-]mirror[=(push|fetch)]
+                          set up remote as a mirror to push to or fetch from
+
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/m/teju2/lab1 (master)
+$ git branch -m main
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/m/teju2/lab1 (main)
+$ git push -u origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 212 bytes | 212.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/vvce23ise0048-sys/lab1.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/m/teju2/lab1 (main)
+$ git log
+commit c3ba889c21a02591874095cdbe94aae7fe8e5a2b (HEAD -> main, origin/main)
+Author: monishaj2411 <monishaj484@gmail.com>
+Date:   Wed Mar 11 13:39:29 2026 +0530
+
+    first commit
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/m/teju2/lab1 (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/m/teju2/lab1 (main)
+$ git reset
