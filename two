@@ -1,0 +1,106 @@
+$ git init
+Initialized empty Git repository in C:/Users/Shreya Patil/Desktop/mm/.git/
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm (master)
+$ git clone https://github.com/vvce23ise0048-sys/dev01.git
+Cloning into 'dev01'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm (master)
+$ cd "dev01"
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git add .
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git commit -m "first commit"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git checkout -b branch1
+Switched to a new branch 'branch1'
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (branch1)
+$ echo "world">vvc
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (branch1)
+$ git add .
+warning: in the working copy of 'vvc', LF will be replaced by CRLF the next time Git touches it
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (branch1)
+$ git commit -m "commit in branch"
+[branch1 7d0d9d5] commit in branch
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (branch1)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ echo "hii">vvc
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git add .
+warning: in the working copy of 'vvc', LF will be replaced by CRLF the next time Git touches it
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git commit -m "commit in main"
+[main 5d9a470] commit in main
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git merge branch1
+Auto-merging vvc
+CONFLICT (content): Merge conflict in vvc
+Automatic merge failed; fix conflicts and then commit the result.
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main|MERGING)
+$ git diff
+diff --cc vvc
+index 47a950f,cc628cc..0000000
+--- a/vvc
++++ b/vvc
+@@@ -1,1 -1,1 +1,5 @@@
+++<<<<<<< HEAD
+ +hii
+++=======
++ world
+++>>>>>>> branch1
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main|MERGING)
+$ git reset --merge
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git remote rm origin
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git remote add origin https://github.com/vvce23ise0048-sys/dev01.git
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git push origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Writing objects: 100% (3/3), 238 bytes | 34.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/vvce23ise0048-sys/dev01.git
+   2389f74..5d9a470  main -> main
+
+Shreya Patil@DESKTOP-J8V3SPF MINGW64 ~/Desktop/mm/dev01 (main)
+$ git push origin branch1
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Writing objects: 100% (3/3), 240 bytes | 60.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'branch1' on GitHub by visiting:
+remote:      https://github.com/vvce23ise0048-sys/dev01/pull/new/branch1
+remote:
+To https://github.com/vvce23ise0048-sys/dev01.git
+ * [new branch]      branch1 -> branch1
